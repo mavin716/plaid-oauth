@@ -21,12 +21,12 @@
         onSuccess: function (public_token, metadata) {
 //          Send public_token to your backend, then redirect the user
 //          Example:
-          fetch("https://your-api.com/api/set_access_token", {
+          fetch("https://localhost:8080/api/set_access_token", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ public_token })
           }).then(() => {
-            window.location.href = "https://yourapp.com/";
+            window.location.href = "https://localhost:8080/";
           });
 
           console.log("Success", public_token);
